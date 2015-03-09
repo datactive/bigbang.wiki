@@ -23,3 +23,6 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1579410&isnumber=33
 ### Text Processing
 
 Lo and Ounis. "Automatically Building a Stopword List for an Information Retrieval System" [link](http:terrierteam.dcs.gla.ac.uk/publications/rtlo_DIRpaper.pdf)
+
+Duncheneaut, N. "Socialization in an Open Source Software Community: A Socio-Technical Analysis" [link]
+(http://link.springer.com/article/10.1007%2Fs10606-005-9000-1#page-1)
