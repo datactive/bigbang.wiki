@@ -42,11 +42,12 @@ Governance will now be determined by consensus of the Core Developers. Core Deve
 
 To become a Core Developer, one must be voted in by consensus of the existing Core Developers. 
 
-A list of Core Developers (or PRIMARY AUTHORS) can be found in the [AUTHORS file](https://github.com/datactive/bigbang/blob/dev/AUTHORS)
+This is a list of the current Core Developers, which must be updated by the Project Steering Committee after the induction of each new Core Developer:
+* Sebastian Benthall
 
 Core Developers must:
 
-* Make useful contributions to the project in the form of commits at least once in a 9-month period, else they lose their Core Developer status and revert to being a Contributor.
+* Make useful contributions to the project in the form of commits at least once in a 9-month period, else they become Inactive. Inactive Core Developers have the same project privileges as Contributors.
 * Review code contributions, which may come from other Core Developers and Contributors. A review should result in either (a) instructions on how to bring the code to a more acceptable condition or (b) merging the changes in and notifying the submitter that this has been done.
 * Core Developers also have the option to “self-review” and commit changes directly. It is at the discretion of individual Core Developers when this is appropriate, but it should be rare - we encourage committers to only use this option when they deem a change extremely minor. 
 
