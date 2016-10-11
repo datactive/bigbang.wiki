@@ -40,7 +40,7 @@ Governance will now be determined by consensus of the Core Developers. Core Deve
 
 ## Core Developers
 
-To become a Core Developer, one must be voted in by consensus of the existing Core Developers. 
+To become a Core Developer, one must be voted in by consensus of the current active Core Developers. 
 
 This is a list of the current Core Developers, which must be updated by the Project Steering Committee after the induction of each new Core Developer:
 * Sebastian Benthall
