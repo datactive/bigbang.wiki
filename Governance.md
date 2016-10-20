@@ -18,7 +18,7 @@ The BigBang project (The Project) is an open source software project. The goal o
 
 The Project is developed by a team of distributed developers, called Contributors. Contributors are individuals who have contributed code, documentation, designs or other work to one or more Project repositories. Anyone can be a Contributor. Contributors can be affiliated with any legal entity or none. Contributors participate in the project by submitting, reviewing and discussing GitHub Pull Requests and Issues and participating in open and public Project discussions on GitHub and mailing lists. The foundation of Project participation is openness and transparency.
 
-Here is a list of the current Contributors to the main IPython repository:
+Here is a list of the current Contributors to the main BigBang repository, https://github.com/datactive/bigbang/:
 
 https://github.com/datactive/bigbang/graphs/contributors
 
@@ -48,8 +48,9 @@ This is a list of the current Core Developers, which must be updated by the Proj
 Core Developers must:
 
 * Make useful contributions to the project in the form of commits at least once in a 9-month period, else they become Inactive. Inactive Core Developers have the same project privileges as Contributors.
-* Review code contributions, which may come from other Core Developers and Contributors. A review should result in either (a) instructions on how to bring the code to a more acceptable condition or (b) merging the changes in and notifying the submitter that this has been done.
-* Core Developers also have the option to “self-review” and commit changes directly. It is at the discretion of individual Core Developers when this is appropriate, but it should be rare - we encourage committers to only use this option when they deem a change extremely minor. 
+* Review code contributions, which may come from other Core Developers and Contributors. A review should result in either (a) instructions on how to bring the code to a more acceptable condition or (b) merging the changes in and notifying the submitter that this has been done. 
+
+Core Developers also have the option to “self-review” and commit changes directly. It is at the discretion of individual Core Developers when this is appropriate, but it should be rare - we encourage committers to only use this option when they deem a change extremely minor. 
 
 ## BigBang Improvement Proposals (BBIP)
 
@@ -74,6 +75,7 @@ If a Contributor would like to submit a BBIP, they are welcome to write it as a 
 
 In the event that a revision to these bylaws becomes necessary, authority for that decision lies with the currently presiding Project Steering Committee (PSC). The PSC at any time is made up of the top 5 Core Developers over the past 365 days, by number of commits. If there are fewer than five active Core Developers available to serve on the Project Steering Committee, the Contributors with the highest number of commits in the past 365 days may fill the remaining positions. Changes to these bylaws should be made by consensus if at all possible.
 
+For the purpose of considering place in the Steering committee, "number of commits" here means the sum of commits to the `master` and `gh-pages` branches of the https://github.com/datactive/bigbang/ repository.
 ## Private communications
 
 Unless specifically required, all Governance related discussions and activities will be public and done in collaboration and discussion with the Project Contributors and Community. Private communications will be used sparingly and only when a specific matter requires privacy.  When private communications and decisions are needed, the Core Developers will do its best to summarize those to the Community after eliding personal/private/sensitive information that should not be posted to the public internet.
