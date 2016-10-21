@@ -1,10 +1,10 @@
-# BigBang Project Governance -- DRAFT
+# BigBang Project Governance
 
 The BigBang project is based on the recognition that the design of our technical systems are the result of many human choices. As a reflective microcosm of sociotechnical organization in general, BigBang encourages activate participation in its governance. This document details the bylaws of the BigBang community.
 
 ## Precedent
 
-As of (date), BigBang is governed by its committers as a consensus-based democracy]. For a definitive description of how this process should work in an open source project, please read the [relevant section](http://producingoss.com/en/consensus-democracy.html) of "Chapter 4. Social and Political Infrastructure", in _Producing Open Source Software_, by Karl Fogel.
+As of October 21, 2016, BigBang is governed by its contributors as a consensus-based democracy. For a definitive description of how this process should work in an open source project, please read the [relevant section](http://producingoss.com/en/consensus-democracy.html) of "Chapter 4. Social and Political Infrastructure", in _Producing Open Source Software_, by Karl Fogel.
 
 Open source projects often take their governance processes from projects that are technically "upstream" of them. As precedent for its own governance mechanisms, BigBang looks to the bylaws of scientific computing (especially, Python) projects such as [NumPy](http://docs.scipy.org/doc/numpy-dev/dev/governance/governance.html) and [Jupyter](https://github.com/jupyter/governance).
 
