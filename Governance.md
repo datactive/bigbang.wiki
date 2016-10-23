@@ -44,6 +44,7 @@ To become a Core Developer, one must be voted in by consensus of the current act
 
 This is a list of the current Core Developers, which must be updated by the Project Steering Committee after the induction of each new Core Developer:
 * Sebastian Benthall
+* Aryan Falahatpisheh
 
 Core Developers must:
 
