@@ -9,3 +9,5 @@ Attendees:
 ## Updates
 
 ## How to deal with ongoing research
+
+## Studying demographics
