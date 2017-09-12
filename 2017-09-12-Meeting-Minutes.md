@@ -47,3 +47,12 @@ ND: We discussed having a sort of chat thing. Should we have one?
 HG: I recommend Gitter.
 
 SB: I will set it up. 
+
+## What to do before next release
+
+ND: What about documentation?
+
+SB: Great. Let's say that's something we need for the next release and discuss it in our next meeting, as it's a larger discussion.
+
+https://github.com/datactive/bigbang/issues/286
+
