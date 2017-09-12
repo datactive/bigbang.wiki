@@ -8,6 +8,27 @@ Attendees:
 
 ## Updates
 
-## How to deal with ongoing research
+Harsh has graduated and is working in Data Science.
+
+Seb and Nick are still finishing their disserations.
+
+Indian Supreme Court has said privacy is a fundamental right. CIS India was involved in that parliamentary committee.
 
 ## Studying demographics
+
+Nick has been trying to understand demographics across a large number of mailing lists. Maybe can learn some things, starting with gender and then generalizing from there.
+
+HG: If you do some research using automated tools, shouldn't we worry about how accurate it is, so people have a bound about how well it performs.
+
+ND: Yes, working on getting a start for now. There's a large need for manual or crowdsourced identification, but automation may help speed it up.
+
+HG: Can you explain in one line or two how it work?
+
+ND: I'm using a library that uses birth records in different countries to draw a connection between names and gender. It has drawbacks that it is rather specific to some countries. These groups are more global. Also, it has a very high confidence threshold, so I am developing a workflow for importing in new names.
+
+HG: We could also use WikiData for this. You can query WikiData for particular persons, attributes associated with them. Maybe that could improve accuracy.
+
+ND: There's some work on GitHub commits, Google+, which has gender marked. Not sure whether it will make a big difference.
+
+## How to deal with ongoing research in the repository
+
