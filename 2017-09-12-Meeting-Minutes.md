@@ -32,3 +32,18 @@ ND: There's some work on GitHub commits, Google+, which has gender marked. Not s
 
 ## How to deal with ongoing research in the repository
 
+How do we reuse useful code?
+
+Let's put more general features in the library and then put an illustration of it in examples.
+
+HG: That puts more work on the developer side, because the developer doesn't always have the incentive to generalize the function. Rather than having most logic in the example itself, should break away the functionality into the library code.
+
+ND: Jupyter notebook is good for documentation of research, the logic of it. Everything will have different needs. A lot of the benefit of BigBang is showing people are investigating this question.
+
+ND: How do we manage growth of our personal scientific code and general use software. If we agree that there's a differentiation between the two, and agree to communicate early about the general code, that would be good.
+
+ND: We discussed having a sort of chat thing. Should we have one?
+
+HG: I recommend Gitter.
+
+SB: I will set it up. 
