@@ -1,5 +1,15 @@
 This page collects documentation on how to use and contribute to repositories of large mailing list archives.
 
+## Available archives
+
+Archives may not be publicly accessible (for privacy purposes, to avoid large data transfer costs), but if you're doing research on this, just reach out to the contact and they'll provide access.
+
+* [IETF](https://www.ietf.org/): [`ietf-archives` repository](https://github.com/npdoty/ietf-archives); Contact: [@npdoty](https://github.com/npdoty/)
+* [ICANN](https://www.icann.org/): Contact [@nllz](https://github.com/nllz/)
+* [W3C](https://www.w3.org/): Contact [@npdoty](https://github.com/npdoty/)
+
+_If you have collected a set of mailing list archives for some organization, feel free to add them here._
+
 ## git-lfs
 
 Mailing list archive repositories use [git-lfs](https://git-lfs.github.com/) to store the contents of the `.mail` and other large files. So first, install `git-lfs` either with `brew install git-lfs` or with the [operating-system-specific latest release](https://github.com/git-lfs/git-lfs/releases).
