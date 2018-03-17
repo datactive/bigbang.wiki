@@ -16,10 +16,30 @@ over time?
 - What is the relationship between mailinglist participation and RFC authors
 
 - How did the usage of specific words evolve (of combined lists, and specific lists)
-- How do certain topical words move between mailinglist, are there central nodes for this?
-- What are 'trending topics' for X period for X mailinglist
-- How is the distribution of mailinglist contributors
-
+  - How do certain topical words move between mailinglist, are there central nodes for this?
+  - What are 'trending topics' for X period for X mailinglist
 
 * What is the gender distribution of participants?
-* Does the gender distribution of conversation differ from the gender distribution of the participants?
+  * Does the gender distribution of conversation differ from the gender distribution of the participants?
+
+
+## Existing notebooks / work
+
+* word analysis
+  * single word trends, multi word trends across list
+  * influential words (that move between mailing lists?)
+  * recurring words from particular senders
+  * use of words by a user on multiple lists
+  * first occurrence in a list
+
+* interaction graphs
+  * replies between people
+  * threads and thread lengths
+  * overlap between mailing lists/groups
+
+* entity resolution / consolidation
+  * affiliation
+
+* basic descriptive statistics on a mailing list
+
+* cohort visualization
