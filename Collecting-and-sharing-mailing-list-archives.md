@@ -5,7 +5,7 @@ This page collects documentation on how to use and contribute to repositories of
 Archives may not be publicly accessible (for privacy purposes, to avoid large data transfer costs), but if you're doing research on this, just reach out to the contact and they'll provide access.
 
 * [IETF](https://www.ietf.org/): [`ietf-archives` repository](https://github.com/npdoty/ietf-archives); Contact: [@npdoty](https://github.com/npdoty/)
-[`full ietf-archives` repository] Contact [@nllz](https://github.com/nllz/)(http://103.104.244.5/IETFmailMarch2018.tar.gz)
+[`full ietf-archives` repository](http://103.104.244.5/IETFmailMarch2018.tar.gz); Contact: [@nllz](https://github.com/nllz/)
 * [ICANN](https://www.icann.org/): Contact [@nllz](https://github.com/nllz/)(http://103.104.244.5/ICANNmailMarch2018.tar.xz)
 * [W3C](https://www.w3.org/): Contact [@npdoty](https://github.com/npdoty/)
 
