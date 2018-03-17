@@ -42,4 +42,4 @@ over time?
 
 * basic descriptive statistics on a mailing list
 
-* cohort visualization
+* cohort visualization [DONE]
