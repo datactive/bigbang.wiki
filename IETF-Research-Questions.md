@@ -26,11 +26,11 @@ over time?
 ## Existing notebooks / work
 
 * word analysis
-  * single word trends, multi word trends across list
-  * influential words (that move between mailing lists?)
-  * recurring words from particular senders
-  * use of words by a user on multiple lists
-  * first occurrence in a list
+  * single word trends, multi word trends across list [DONE]
+  * influential words (that move between mailing lists?) [DONE]
+  * recurring words from particular senders [DONE]
+  * use of words by a user on multiple lists [DONE]
+  * first occurrence in a list [DONE]
 
 * interaction graphs
   * replies between people
