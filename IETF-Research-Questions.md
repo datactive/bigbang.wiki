@@ -46,10 +46,21 @@ over time?
 
 ## Presentation
 
+��, 12 1 2006 18:24:14 +0100 
+iso-f675-5 unknown encoding in message 
+������,01 ���� 2002 20:15:33 +0800 
+x-unknown unknown encoding in message Fri, 32 Jan 2008 19:05:18 +0900 
+
 Statistics:
 * Amount of total emails
+1.944.019
 * Amount of emailaddresses these were sent from
+19204
 * Number of mailinglists
+1016 downloaded, 955 analyzed
+* One mailaddress sent 80533 messages
+* Most contributors sent 1 or 2 messages (spam?)
+
 * Cohorts / tenure
 
 Network Analysis
