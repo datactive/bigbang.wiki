@@ -43,3 +43,26 @@ over time?
 * basic descriptive statistics on a mailing list
 
 * cohort visualization [DONE]
+
+## Presentation
+
+Statistics:
+* Amount of total emails
+* Amount of emailaddresses these were sent from
+* Number of mailinglists
+* Cohorts / tenure
+
+Network Analysis
+* Clustering vs one community
+* Showing clusters
+* Centrality of top posters
+* What percentage of mails was sent by the top 1% contributors
+
+Word
+* uses of IPv6, middlebox/es, catenet, DECnet on ietf@ietf
+* influential words
+
+Threads
+* Longest thread on ietf@ietf
+
+
