@@ -1,6 +1,6 @@
 # Research questions of interest for IETF101 Hackathon hacking
 
-_Feel free to add, or add notes._
+_Feel free to add._
 
 * how many participants total in IETF work?
 * how "sticky" is participation?
@@ -46,10 +46,10 @@ over time?
 
 ## Presentation
 
-��, 12 1 2006 18:24:14 +0100 
-iso-f675-5 unknown encoding in message 
-������,01 ���� 2002 20:15:33 +0800 
-x-unknown unknown encoding in message Fri, 32 Jan 2008 19:05:18 +0900 
+[Slides presented at IETF101 Hackathon](https://github.com/IETF-Hackathon/ietf101-project-presentations/blob/master/MailingListAnalysis-ietf101-presentation.pdf)
+
+Issues:
+* x-unknown unknown encoding in message Fri, 32 Jan 2008 19:05:18 +0900 
 
 Statistics:
 * Amount of total emails
