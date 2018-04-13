@@ -24,6 +24,8 @@ https://github.com/datactive/bigbang/graphs/contributors
 
 The Project Community consists of all Contributors and Users of the Project. Contributors work on behalf of and are responsible to the larger Project Community and we strive to keep the barrier between Contributors and Users as low as possible.
 
+All members of the Project Community are expected to abide by and maintain the [code of conduct](https://github.com/datactive/bigbang/blob/master/CODE_OF_CONDUCT.md) in order to make participation in our project and our community a harassment-free experience for everyone.
+
 ## Governance
 
 This section describes the governance and leadership model of The Project.
