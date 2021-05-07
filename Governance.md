@@ -48,6 +48,8 @@ This is a list of the current Core Developers, which must be updated by the Proj
 * Sebastian Benthall
 * Aryan Falahatpisheh
 * Nick Doty
+* Niels ten Oever
+* Christoph Becker
 
 Core Developers must:
 
