@@ -1,33 +1,73 @@
-BigBang bi-weekly call June 4 - 9:00 ET, 13:00 UTC, 15:00 CEST
-
-Present: Maxigas, Niels, Christoph, Sebastian
-
+BigBang bi-weekly call June 18 - 9:00 ET, 13:00 UTC, 15:00 CEST
+ 
+Present: Maxigas, Niels, Christoph, Sebastian, Nick Doty
+ 
 Preliminary agenda:
 
         - Updates BigBang
 
     - Packaging BigBang for web (maxigas)
 
+    - Google Collab
+
+    - Allowed for Python notebooks + extensions to syntax to specify installing packages from Pip
+
+    - Running on machines that has storage that can be used
+
+    - Problem: BigBang could not be installed because it was not in Pip
+
+    - Solution: Produced BigBang package for Pip
+
+    - Still some issues, but working on it over the summer
+
     - Updates BigBang
 
     - My only update would be that I made a list of IGF mailman archives (had to leave out many closed ones and some DCs that use Google groups). However, when I scrape them I get an error message that says it cannot find a mailing list name... (riccardo)
 
-    - Make issue? [TODO]
+    - Make issue? DONE
+
+    https://github.com/datactive/bigbang/issues/472
 
     - As for 3GPP, I'm going on with the scraping and shared some archives with Christoph, who's doing the same at a much quicker pace than me. (riccardo)
 
     - Provenance / data storage
 
-    - Christoph is close to scraping all the lists that are currently in examples/
+    - Christoph is close to scraping all the lists that are currently in examples/, which allows discovering new edge cases and errors. These can go into the same issue as above:
+
+    https://github.com/datactive/bigbang/issues/472
 
     - Niels will look at recent updates to lists mm.icann.txt, mm.ietf.txt, etc, maybe even add RIPE lists [TODO]
 
     - Knowledge Graphs (Niels)
 
+    Xue (Effy) Li has presented her work on affiliation and coreference extraction. She does this in Jypyter notebook. Paul and Effy committed to adding to BigBang
+
     - Prototype Fund (Christoph)
 
-    - AOB
+    - Germany works with paper :)
 
+    - Last Friday there was a meeting with the funding body, mostly on admin
+
+    - Need to setup a collaboration agreement among us, because formally will be an issue
+
+    - Funding Period will be from September 1 to December 31
+
+    - 3 ppl for 2 - 3 hours per week (420 hours, 50 euros per hour)
+
+    - Works as a fellowship
+
+    - Additional equipment can be funded
+
+    - The restriction is that the work would have to be done by people who live in Germany, so the money would have to go through Christoph.  We need to arrange this carefully.  We could do this by filling up some time sheets -- the key is to keep track of hours and works done -- the biweekly meetings are useful but probably not sufficient for this.
+
+    - AOB: Next IETF hackathon is in July 19-23: should we show up in numbers?
+
+    - People should register for the Hackathon
+
+          - Mallory and maybe others are invited to next meeting.
+
+Things to work on during funding period:
+          https://docs.google.com/document/d/193FBZrV2xRGm2v-AkXzOMDWYaCI6tP9AcavWCQVWxKQ/edit
 
 
 
